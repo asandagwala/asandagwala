@@ -1,116 +1,109 @@
-<!--
-  Asanda Dunn | GitHub profile
-  Palette: charcoal, warm ivory, terracotta.
--->
+<!-- Profile landing page: editorial monochrome with a single blue accent. -->
 
-<div align="center">
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Asanda Dunn — Software Engineering, Full-Stack Development and Product Systems" width="100%" />
+</p>
 
-# ASANDA DUNN
+<p align="center">
+  <strong>SOFTWARE ENGINEERING&nbsp;&nbsp; / &nbsp;&nbsp;FULL-STACK DEVELOPMENT&nbsp;&nbsp; / &nbsp;&nbsp;PRODUCT SYSTEMS</strong>
+</p>
 
-### Software Engineering · Business Analysis · Product Thinking
+<p align="center">
+  <a href="https://github.com/asandagwala?tab=repositories">REPOSITORIES</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/asandagwala">GITHUB</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://imvelaphi-family-tree.vercel.app">IMVELAPHI</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://uhuru-one.vercel.app">UHURU</a>
+</p>
 
-*I build systems, explore problems, and turn ideas into practical solutions.*
+---
 
-<br />
+## Engineering, product development & systems thinking
 
-<a href="https://github.com/asandagwala?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-904f32?style=flat-square&labelColor=24211f" alt="Explore repositories" />
-</a>
+I build software products that solve practical problems. My work spans full-stack application development, backend systems, data models, workflow design, third-party integrations, and AI-enabled product features.
 
-<br /><br />
+I am comfortable moving between the technical and the operational: understanding the problem, defining how a system should behave, designing the workflow and data behind it, and implementing the software. My approach is shaped by experience across engineering, entrepreneurship, business operations, and legal and bid administration—not just by the code in front of me.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=24211f&height=2&section=header" width="100%" alt="" />
+**My focus:** building useful, robust software; understanding the systems around it; and making complex workflows easier for people to use and manage.
 
-</div>
-
-## About
-
-I'm a software engineering student and business-minded problem solver based in Cape Town, South Africa.
-
-My path into technology has not been linear. I bring experience from engineering, entrepreneurship, operations, and legal administration into the way I approach software. That background has taught me to look beyond the code: understand the people using a system, identify the problem worth solving, and think carefully about how a solution works in the real world.
-
-I'm currently completing an **Occupational Diploma in Software Engineering at WeThinkCode_**, while developing my skills in business analysis, software design, and systems thinking.
-
-## What I work on
+## Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### Software engineering
-Building and understanding applications, APIs, databases, and maintainable systems.
-
+      <h3><a href="https://github.com/asandagwala/BorderlessCheckOut">UHURU — BORDERLESS CHECKOUT</a></h3>
+      <p><sub>FINTECH · PAYMENTS · MERCHANT SYSTEMS</sub></p>
+      <p>A payment platform concept for African merchants, enabling USDC checkout on Base Sepolia with server-side transaction verification. The wider merchant workspace brings together orders, payment records, refunds, supplier invoices, treasury policy checks, audit trails, and AI-assisted support.</p>
+      <p><a href="https://uhuru-one.vercel.app">Open application</a> · <a href="https://youtu.be/R2BtQFe14NU">Watch demo</a> · <a href="https://github.com/asandagwala/BorderlessCheckOut">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-
-### Business & product thinking
-Connecting user needs, operational realities, and technical implementation.
-
+      <h3><a href="https://yeshub-app.vercel.app">MASLINK — YES AI HUB</a></h3>
+      <p><sub>PROCUREMENT TECHNOLOGY · AI · ENTERPRISE SOFTWARE</sub></p>
+      <p>An enterprise-to-SME opportunity platform connecting tenders, RFQs, and funding with suitable suppliers. The system includes SME readiness profiles, compliance-document checks, organisation verification, explainable AI-assisted evaluation, procurement shortlisting, role-based access, audit records, and integrations.</p>
+      <p><a href="https://yeshub-app.vercel.app">Open platform</a> · <em>Source repository is private.</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### Systems & infrastructure
-Learning Linux administration, networking, containers, and development workflows.
-
+      <h3><a href="https://github.com/asandagwala/family-tree-">IMVELAPHI — FAMILY ARCHIVE</a></h3>
+      <p><sub>FULL-STACK · DATA MODELLING · AI</sub></p>
+      <p>A private, multi-family digital archive built around family trees, people profiles, photographs, family albums, gatherings, birthdays, clan names, and heritage stories. Each family has its own private space, with an assistant that answers questions using the family's recorded information.</p>
+      <p><a href="https://imvelaphi-family-tree.vercel.app">Open application</a> · <a href="https://github.com/asandagwala/family-tree-">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-
-### Security & quality
-Exploring secure configurations, testing, risk awareness, and practical safeguards.
-
+      <h3><a href="https://github.com/asandagwala/famba">FAMBA — CROSS-BORDER PAYMENTS</a></h3>
+      <p><sub>FINTECH · BLOCKCHAIN · AFRICAN MARKETS</sub></p>
+      <p>A cross-border payments product concept for African businesses. It brings together payment links, multi-currency checkout, supplier payments, USDC transfers on Base, transaction verification, indicative savings, and a read-only AI merchant assistant.</p>
+      <p><a href="https://github.com/asandagwala/famba">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/asandagwala/brownfields">ROBOT WORLDS</a></h3>
+      <p><sub>JAVA · BACKEND ENGINEERING · APIs</sub></p>
+      <p>A grid-based robot simulation server with socket and HTTP interfaces. The project explores command handling, client/server communication, JSON protocols, world state, and persistence with SQLite.</p>
+      <p><a href="https://github.com/asandagwala/brownfields">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/asandagwala/cybersecurity-network-auditor">CYBERSECURITY NETWORK AUDITOR</a></h3>
+      <p><sub>PYTHON · SECURITY · AUTOMATION</sub></p>
+      <p>A Python security-auditing project that checks network and device configurations against defined controls, classifies findings by severity, and produces actionable recommendations.</p>
+      <p><a href="https://github.com/asandagwala/cybersecurity-network-auditor">Source code</a></p>
     </td>
   </tr>
 </table>
 
-## Selected work
+## Technical toolkit
 
-A few projects that reflect the areas I'm exploring:
-
-| Project | Focus |
+| Area | Technologies and practice |
 | --- | --- |
-| [**Borderless Checkout**](https://github.com/asandagwala/BorderlessCheckOut) | A demo payment platform for merchants, using USDC on Base Sepolia, with payment verification and a merchant dashboard. |
-| [**Robot Worlds**](https://github.com/asandagwala/brownfields) | A Java-based robot simulation server exploring APIs, persistence, and client/server interactions. |
-| [**Cybersecurity Network Auditor**](https://github.com/asandagwala/cybersecurity-network-auditor) | A Python project for assessing network and device configurations against security checks. |
-| [**Red Hat Linux Administration**](https://github.com/asandagwala/red-hat-linux-administration) | Practical notes and exercises documenting my Linux administration learning. |
+| **Languages** | Java, Python, JavaScript, TypeScript, SQL |
+| **Frontend** | React, Next.js, HTML, CSS, Tailwind CSS |
+| **Backend & data** | Node.js, APIs, Convex, PostgreSQL, SQLite |
+| **Engineering practice** | Git, GitHub, GitLab, Maven, Docker, CI/CD, automated testing |
+| **Product systems** | Authentication, role-based access, workflow automation, audit trails, integrations |
+| **AI-enabled applications** | Gemini, Claude, retrieval-grounded assistants, structured evaluation workflows |
+| **Infrastructure** | Linux, shell, networking, deployment and environment configuration |
 
-## Technologies & tools
+## How I approach engineering
 
-<div align="center">
+- **Start with the problem.** Understand the people, constraints, business rules, and outcomes before settling on an implementation.
+- **Design the system.** Translate requirements into workflows, data structures, interfaces, and clear system behaviour.
+- **Build end to end.** Work across the frontend, backend, persistence, integrations, and delivery pipeline.
+- **Make behaviour accountable.** Pay attention to validation, permissions, testing, security, traceability, and operational limits.
 
-![Java](https://img.shields.io/badge/Java-24211f?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-24211f?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-24211f?style=flat-square&logo=javascript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-24211f?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-24211f?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-24211f?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-24211f?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-24211f?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-24211f?style=flat-square&logo=linux&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-24211f?style=flat-square&logo=apachemaven&logoColor=white)
+## Background
 
-</div>
+My route into software engineering includes a National Certificate in Mechanical Engineering (Fitting & Machining), business ownership, operational management, and legal and tender administration. That experience gives me a practical understanding of how organisations work and how software can improve the way they operate.
 
-## Currently learning
-
-- Software engineering foundations and application architecture
-- Business analysis, requirements, and process modelling
-- Red Hat Enterprise Linux and shell fundamentals
-- Testing, CI/CD, Docker, and collaborative development practices
-
-## A little beyond the code
-
-I value curiosity, thoughtful conversations, and work that has a tangible purpose. My experience building a business and working across different industries shaped how I approach problems: listen first, ask better questions, and build with the end user in mind.
-
-I'm interested in opportunities where technology, people, and business meet.
+I am currently completing an **Occupational Diploma in Software Engineering at WeThinkCode_** and studying toward the **Entry Certificate in Business Analysis (ECBA™)** through IIBA.
 
 ---
 
-<div align="center">
-
-**Cape Town, South Africa** · [GitHub repositories](https://github.com/asandagwala?tab=repositories)
-
-<sub>Building with intention. Learning continuously.</sub>
-
-</div>
+<p align="center">
+  <strong>ASANDA DUNN</strong><br/>
+  Software Engineering · Product Development · Systems Thinking<br/>
+  Cape Town, South Africa
+</p>
