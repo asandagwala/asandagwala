@@ -39,7 +39,7 @@ I am comfortable moving between the technical and the operational: understanding
       <p><a href="https://uhuru-one.vercel.app">Open application</a> · <a href="https://youtu.be/R2BtQFe14NU">Watch demo</a> · <a href="https://github.com/asandagwala/BorderlessCheckOut">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://yeshub-app.vercel.app">MASLINK — YES AI HUB</a></h3>
+      <h3><a href="https://yeshub-app.vercel.app">YESHUB / MASLINK — YES AI HUB</a></h3>
       <p><sub>PROCUREMENT TECHNOLOGY · AI · ENTERPRISE SOFTWARE</sub></p>
       <p>An enterprise-to-SME opportunity platform connecting tenders, RFQs, and funding with suitable suppliers. The system includes SME readiness profiles, compliance-document checks, organisation verification, explainable AI-assisted evaluation, procurement shortlisting, role-based access, audit records, and integrations.</p>
       <p><a href="https://yeshub-app.vercel.app">Open platform</a> · <em>Source repository is private.</em></p>
@@ -47,7 +47,7 @@ I am comfortable moving between the technical and the operational: understanding
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/asandagwala/family-tree-">IMVELAPHI — FAMILY ARCHIVE</a></h3>
+      <h3><a href="https://github.com/asandagwala/family-tree-">IMVELAPHI — FAMILY TREE & ARCHIVE</a></h3>
       <p><sub>FULL-STACK · DATA MODELLING · AI</sub></p>
       <p>A private, multi-family digital archive built around family trees, people profiles, photographs, family albums, gatherings, birthdays, clan names, and heritage stories. Each family has its own private space, with an assistant that answers questions using the family's recorded information.</p>
       <p><a href="https://imvelaphi-family-tree.vercel.app">Open application</a> · <a href="https://github.com/asandagwala/family-tree-">Source code</a></p>
