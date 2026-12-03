@@ -7,7 +7,7 @@
 
 # ASANDA DUNN
 
-### Software Engineer · Business Analysis · Product Thinking
+### Software Engineering · Business Analysis · Product Thinking
 
 *I build systems, explore problems, and turn ideas into practical solutions.*
 
@@ -15,10 +15,6 @@
 
 <a href="https://github.com/asandagwala?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-904f32?style=flat-square&labelColor=24211f" alt="Explore repositories" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/CONNECT-LINKEDIN-904f32?style=flat-square&labelColor=24211f" alt="LinkedIn" />
 </a>
 
 <br /><br />
