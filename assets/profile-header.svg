@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="390" viewBox="0 0 1400 390" role="img" aria-labelledby="title desc">
+  <title id="title">Asanda Dunn — Software Engineering</title>
+  <desc id="desc">A minimal editorial banner for a software engineering and product development portfolio.</desc>
+  <rect width="1400" height="390" fill="#F4F4F0"/>
+  <rect width="14" height="390" fill="#2455F4"/>
+  <g fill="#101114" font-family="Arial, Helvetica, sans-serif">
+    <text x="76" y="68" font-size="17" font-weight="700" letter-spacing="5">ASANDA DUNN</text>
+    <text x="72" y="190" font-size="100" font-weight="800" letter-spacing="-5">SOFTWARE</text>
+    <text x="72" y="292" font-size="100" font-weight="800" letter-spacing="-5">ENGINEERING</text>
+    <text x="79" y="342" font-size="18" letter-spacing="1.4" fill="#55575D">FULL-STACK DEVELOPMENT  /  PRODUCT SYSTEMS  /  CAPE TOWN</text>
+  </g>
+  <g transform="translate(1110 195)" fill="none" stroke="#2455F4">
+    <circle r="142" stroke-width="2"/>
+    <circle r="106" stroke-width="1.5"/>
+    <circle r="70" stroke-width="1.5"/>
+    <path d="M-160 0H160M0-160V160M-114-114L114 114M114-114L-114 114" stroke-width="1" opacity=".55"/>
+    <path d="M-142 0A142 142 0 0 0 0 142" stroke-width="8"/>
+    <circle cx="0" cy="-106" r="7" fill="#2455F4" stroke="none"/>
+    <circle cx="70" cy="0" r="7" fill="#2455F4" stroke="none"/>
+    <circle cx="-70" cy="0" r="7" fill="#2455F4" stroke="none"/>
+  </g>
+  <path d="M76 24H1324" stroke="#C9CAC5" stroke-width="1"/>
+  <path d="M76 368H1324" stroke="#C9CAC5" stroke-width="1"/>
+</svg>
