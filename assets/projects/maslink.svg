@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+<rect width="640" height="280" fill="#dcdacd"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#615850">01 / PROCUREMENT TECHNOLOGY</text>
+<g transform="translate(64 72)">
+<rect x="82" y="18" width="206" height="166" rx="4" transform="rotate(5 185 101)" fill="#c2a68c"/>
+<rect x="64" y="6" width="206" height="166" rx="4" fill="#fbf9f6" stroke="#9c7d62"/>
+<path d="M91 43h146M91 64h102" stroke="#c2a68c" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#b0532c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M91 98l8 8 16-18M91 133l8 8 16-18"/></g>
+<path d="M130 101h102M130 136h86" stroke="#c2a68c" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g transform="translate(380 76)" fill="none" stroke="#9c7d62"><circle cx="70" cy="58" r="36" stroke-width="2"/><circle cx="170" cy="58" r="36" stroke-width="2"/><circle cx="120" cy="145" r="36" stroke-width="2"/><path d="M106 58h28M91 89l17 28M149 89l-17 28" stroke-width="2"/><path d="M63 59l6 6 11-13M163 59l6 6 11-13" stroke="#b0532c" stroke-width="3"/></g>
+<text x="34" y="250" font-family="Georgia,serif" font-size="27" fill="#24211d">Opportunity, made visible.</text>
+</svg>
