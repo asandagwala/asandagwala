@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+<rect width="640" height="280" fill="#ecdccf"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#615850">03 / HERITAGE &amp; FAMILY ARCHIVE</text>
+<g fill="none" stroke="#9c7d62" stroke-width="2">
+<path d="M320 218V176M320 176L196 132V92M320 176L444 132V92M196 132L130 82V62M196 132L262 82V62M444 132L378 82V62M444 132L510 82V62"/>
+</g>
+<g fill="#fbf9f6" stroke="#9c7d62" stroke-width="2"><circle cx="320" cy="220" r="19"/><circle cx="196" cy="132" r="17"/><circle cx="444" cy="132" r="17"/><circle cx="130" cy="62" r="13"/><circle cx="262" cy="62" r="13"/><circle cx="378" cy="62" r="13"/><circle cx="510" cy="62" r="13"/></g>
+<circle cx="320" cy="220" r="8" fill="#b0532c"/>
+<g fill="#b89155"><circle cx="320" cy="220" r="25" opacity=".22"/><circle cx="196" cy="132" r="23" opacity=".2"/><circle cx="444" cy="132" r="23" opacity=".2"/></g>
+<text x="34" y="258" font-family="Georgia,serif" font-size="27" fill="#24211d">Our roots, remembered.</text>
+</svg>
