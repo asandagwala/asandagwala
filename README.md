@@ -143,8 +143,8 @@ These are the product builds that best show the kind of problems I like working 
 
 My route into software has given me a practical view of how organisations work:
 
-- **Weld Dunn Engineering & Maintenance — Founder & Business Operations Lead (2021–2024):** built and ran an engineering services business, managing procurement, suppliers, quotations, budgets, payroll, contracts, contractors and delivery. Worked with public- and private-sector clients, including Transnet.
-- **Mandla Ntuli Inc. — Paralegal & Bid Office Coordinator (2019–2021):** coordinated tender submissions and legal compliance, including municipal procurement processes.
+- **Weld Dunn Engineering & Maintenance — Founder & Business Operations Lead (2021–2024):** founded and grew a marine and industrial engineering business to six-figure turnover. Won and delivered tenders for Transnet’s national ports and served public- and private-sector clients, including the KZN Department of Health. Managed procurement, supplier relationships, quotations, budgets, payroll, contracts, contractors and delivery.
+- **Mandla Ntuli Inc. — Paralegal & Bid Office Coordinator (2019–2021):** coordinated municipal bid submissions linked to five successful contracts, alongside legal and regulatory compliance.
 - **Healing Botanicals — Founder:** building an e-commerce business across product sourcing, operations, customer experience and online sales.
 - **MASLink — Co-founder:** developing a procurement and opportunity platform for SMEs and enterprise buyers.
 
