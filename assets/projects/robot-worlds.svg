@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+<rect width="640" height="280" fill="#dcdacd"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#615850">05 / JAVA · BACKEND ENGINEERING</text>
+<g transform="translate(166 56)" stroke="#9c7d62" stroke-width="1.4">
+<rect width="300" height="166" fill="#fbf9f6"/>
+<path d="M50 0v166M100 0v166M150 0v166M200 0v166M250 0v166M0 33h300M0 66h300M0 99h300M0 132h300" stroke="#c2a68c"/>
+<rect x="123" y="66" width="54" height="34" rx="4" fill="#c2a68c" stroke="#24211d" stroke-width="2"/>
+<circle cx="138" cy="81" r="4" fill="#b0532c" stroke="none"/><circle cx="162" cy="81" r="4" fill="#b0532c" stroke="none"/>
+<path d="M150 58v-14m-7 7 7-7 7 7" stroke="#b0532c" stroke-width="2" fill="none"/>
+<rect x="0" y="99" width="50" height="33" fill="#ecdccf"/><rect x="250" y="33" width="50" height="33" fill="#ecdccf"/>
+</g>
+<text x="34" y="258" font-family="Georgia,serif" font-size="27" fill="#24211d">Commands. State. Persistence.</text>
+</svg>
