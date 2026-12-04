@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280">
+<rect width="640" height="280" fill="#c2a68c"/>
+<text x="34" y="42" font-family="Arial,sans-serif" font-size="12" letter-spacing="3" fill="#4e4033">02 / MERCHANT PAYMENTS</text>
+<circle cx="318" cy="138" r="78" fill="#f4efe8"/>
+<circle cx="318" cy="138" r="56" fill="none" stroke="#9c7d62" stroke-width="2"/>
+<text x="318" y="130" text-anchor="middle" font-family="Georgia,serif" font-size="29" fill="#24211d">USDC</text><text x="318" y="153" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="2" fill="#615850">PAYMENT</text>
+<g fill="#fbf9f6"><circle cx="106" cy="88" r="28"/><circle cx="520" cy="88" r="28"/><circle cx="106" cy="202" r="28"/><circle cx="520" cy="202" r="28"/></g>
+<g font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#24211d" text-anchor="middle"><text x="106" y="92">ZA</text><text x="520" y="92">NG</text><text x="106" y="206">GH</text><text x="520" y="206">KE</text></g>
+<g fill="none" stroke="#fbf9f6" stroke-width="2.5" stroke-dasharray="7 7"><path d="M134 88Q210 20 260 106M376 106Q448 20 492 88M134 202Q210 250 260 170M376 170Q448 250 492 202"/></g>
+<path d="M288 138h-16m8-8-8 8 8 8M348 138h16m-8-8 8 8-8 8" stroke="#b0532c" stroke-width="3" fill="none"/>
+<text x="34" y="258" font-family="Georgia,serif" font-size="27" fill="#24211d">Payments without borders.</text>
+</svg>
