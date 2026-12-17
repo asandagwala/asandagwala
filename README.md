@@ -145,20 +145,10 @@ My route into software has given me a practical view of how organisations work:
 
 - **Weld Dunn Engineering & Maintenance — Founder & Business Operations Lead (2021–2024):** founded and grew a marine and industrial engineering business to six-figure turnover. Won and delivered tenders for Transnet’s national ports and served public- and private-sector clients, including the KZN Department of Health. Managed procurement, supplier relationships, quotations, budgets, payroll, contracts, contractors and delivery.
 - **Mandla Ntuli Inc. — Paralegal & Bid Office Coordinator (2019–2021):** coordinated municipal bid submissions linked to five successful contracts, alongside legal and regulatory compliance.
-- **Healing Botanicals — Founder:** building an e-commerce business across product sourcing, operations, customer experience and online sales.
 - **MASLink — Co-founder:** developing a procurement and opportunity platform for SMEs and enterprise buyers.
 
 This background means I don't approach a software requirement as an abstract ticket. I think about the process it changes, the people accountable for it, the data it depends on and what happens when it fails.
 
-## Education & development
-
-- **Occupational Diploma in Software Engineering** — WeThinkCode_ · In progress
-- **Entry Certificate in Business Analysis (ECBA™)** — IIBA · Enrolled
-- **Certificate in Full Stack Development** — FNB App Academy · 2025
-- **Higher Certificate in Law** — UNISA · Distinction
-- **National Certificate N3: Mechanical Engineering (Fitting & Machining)** — Umfolozi TVET College
-- **Introduction to Cybersecurity** — Cisco Networking Academy · 2026
-- **Intro to Programming** — Code Your Future · 2026
 
 ---
 
